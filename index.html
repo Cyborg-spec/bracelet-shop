@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisan Bracelets - Ручные Браслеты</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Artisan Bracelets</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Главная</a></li>
+                <li><a href="#about" class="nav-link">О нас</a></li>
+                <li><a href="#products" class="nav-link">Коллекция</a></li>
+                <li><a href="#testimonials" class="nav-link">Отзывы</a></li>
+                <li><a href="#contact" class="nav-link">Контакты</a></li>
+            </ul>
+            <div class="nav-cart">
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="floating-elements">
+                <div class="floating-element" data-speed="2">💎</div>
+                <div class="floating-element" data-speed="1.5">✨</div>
+                <div class="floating-element" data-speed="3">🌟</div>
+                <div class="floating-element" data-speed="2.5">💍</div>
+                <div class="floating-element" data-speed="1.8">🔮</div>
+                <div class="floating-element" data-speed="2.2">💫</div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Созданные с</span>
+                <span class="title-line highlight">Любовью</span>
+            </h1>
+            <p class="hero-description">
+                Откройте для себя нашу уникальную коллекцию ручных браслетов. 
+                Каждый предмет рассказывает историю мастерства и красоты.
+            </p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">Смотреть Коллекцию</a>
+                <a href="#about" class="btn btn-secondary">Узнать Больше</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Почему Artisan Bracelets?</h2>
+                <p class="section-subtitle">Мы создаем не просто украшения, а произведения искусства</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Уникальный Дизайн</h3>
+                    <p>Каждый браслет создается вручную с вниманием к каждой детали, гарантируя уникальность каждого предмета.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💎</div>
+                    <h3>Премиум Материалы</h3>
+                    <p>Мы используем только высококачественные материалы и проверенные методы для создания украшений, которые прослужат долго.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💝</div>
+                    <h3>Идеальный Подарок</h3>
+                    <p>Наши браслеты станут заботливыми подарками для особых случаев и просто потому, что вы заботитесь.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Наша Коллекция</h2>
+                <p class="section-subtitle">Выберите свой идеальный браслет</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-emoji">💎</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Кристальная Элегантность</h3>
+                        <p class="product-description">Изысканный браслет с кристальными элементами</p>
+                        <div class="product-price">45.00 AZN</div>
+                        <button class="btn btn-add-to-cart" data-product="Кристальная Элегантность" data-price="45.00">
+                            Добавить в Корзину
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-emoji">🌿</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Гармония Природы</h3>
+                        <p class="product-description">Органичный дизайн с природными мотивами</p>
+                        <div class="product-price">38.00 AZN</div>
+                        <button class="btn btn-add-to-cart" data-product="Гармония Природы" data-price="38.00">
+                            Добавить в Корзину
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-emoji">✨</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Звездная Мечта</h3>
+                        <p class="product-description">Волшебный браслет с звездными элементами</p>
+                        <div class="product-price">52.00 AZN</div>
+                        <button class="btn btn-add-to-cart" data-product="Звездная Мечта" data-price="52.00">
+                            Добавить в Корзину
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-emoji">🌸</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Цветочное Очарование</h3>
+                        <p class="product-description">Нежный браслет с цветочными мотивами</p>
+                        <div class="product-price">42.00 AZN</div>
+                        <button class="btn btn-add-to-cart" data-product="Цветочное Очарование" data-price="42.00">
+                            Добавить в Корзину
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Что Говорят Наши Клиенты</h2>
+                <p class="section-subtitle">Отзывы от довольных покупателей</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Абсолютно потрясающе! Мастерство невероятное, и это стало моим любимым аксессуаром. Очень рекомендую!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <span class="author-name">Айгюн А.</span>
+                        <span class="author-location">Баку</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Я купила это как подарок для моей лучшей подруги, и она абсолютно в восторге! Качество выдающееся."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <span class="author-name">Лейла М.</span>
+                        <span class="author-location">Гянджа</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Красивые, уникальные предметы, которые всегда получают комплименты. Внимание к деталям замечательное."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <span class="author-name">Нармин С.</span>
+                        <span class="author-location">Сумгаит</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Свяжитесь с Нами</h2>
+                <p class="section-subtitle">Мы всегда рады услышать от вас</p>
+            </div>
+            <div class="contact-content">
+                <form class="contact-form" action="mailto:contact.cavidan.sultan@gmail.com" method="post" enctype="text/plain">
+                    <div class="form-group">
+                        <label for="name">Имя</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Электронная почта</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Отправить Сообщение</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Artisan Bracelets</h3>
+                    <p>Создано с любовью и заботой</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Artisan Bracelets. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
